@@ -1,6 +1,6 @@
-# 📊 Telecom Customer Churn Prediction & Risk Scoring System
+# Telecom Customer Churn Prediction & Risk Scoring System
 
-## 📌 1. Business Problem
+## 1. Business Problem
 
 Customer churn represents a major financial risk for telecom companies. 
 Acquiring a new customer costs significantly more than retaining an existing one.
@@ -14,7 +14,7 @@ The objective of this project is to:
 
 ---
 
-## 📂 2. Dataset Description
+## 2. Dataset Description
 
 The dataset contains telecom customer information including:
 
@@ -47,21 +47,21 @@ The dataset contains telecom customer information including:
 
 ---
 
-## 🔎 3. Exploratory Data Analysis (EDA)
+## 3. Exploratory Data Analysis (EDA)
 
 Key Findings:
 
-- 📉 Month-to-month contracts have significantly higher churn rate.
-- 🌐 Fiber optic customers show higher churn compared to DSL users.
-- 💳 Electronic check payment method is strongly associated with churn.
-- ⏳ Customers with low tenure are more likely to leave.
-- 💰 Higher monthly charges correlate with increased churn risk.
+- Month-to-month contracts have significantly higher churn rate.
+- Fiber optic customers show higher churn compared to DSL users.
+- Electronic check payment method is strongly associated with churn.
+- Customers with low tenure are more likely to leave.
+- Higher monthly charges correlate with increased churn risk.
 
 These insights guided feature selection and business strategy.
 
 ---
 
-## 🧹 4. Data Preprocessing
+## 4. Data Preprocessing
 
 - Handled missing values
 - Converted categorical variables using encoding
@@ -74,7 +74,7 @@ Train/Test Split:
 
 ---
 
-## 🤖 5. Model Building
+## 5. Model Building
 
 ### Model Used:
 Logistic Regression
@@ -87,7 +87,7 @@ Why Logistic Regression?
 
 ---
 
-## 📊 6. Model Performance
+## 6. Model Performance
 
 Evaluation Metrics:
 
@@ -101,15 +101,15 @@ The model effectively distinguishes between churn and non-churn customers.
 
 ---
 
-## 🎯 7. Customer Risk Score System
+## 7. Customer Risk Score System
 
 Instead of only predicting churn (Yes/No), a probability-based risk scoring system was developed.
 
 Risk Categories:
 
-- 🟢 Low Risk
-- 🟡 Medium Risk
-- 🔴 High Risk
+- Low Risk
+- Medium Risk
+- High Risk
 
 ### Results:
 
@@ -120,28 +120,28 @@ This segmentation allows targeted retention strategies instead of mass campaigns
 
 ---
 
-## 💼 8. Business Impact & Recommendations
+## 8. Business Impact & Recommendations
 
 Based on model insights:
 
-### 🎯 Target High-Risk Customers
+### Target High-Risk Customers
 - Offer promotional discounts (first 3 months)
 - Provide contract upgrade incentives
 
-### 📅 Encourage Long-Term Contracts
+### Encourage Long-Term Contracts
 - Offer better internet speed for 2–3 year contracts
 - Provide visual marketing incentives
 
-### 🎓 Student-Oriented Offers
+### Student-Oriented Offers
 - Special internet packages for high-consumption users
 - Discount bundles for young customers
 
-### 💳 Reduce Electronic Check Usage
+### Reduce Electronic Check Usage
 - Encourage automatic payment methods with small incentives
 
 ---
 
-## 🛠 9. Tools & Technologies
+## 9. Tools & Technologies
 
 - Python
 - Pandas
@@ -153,7 +153,7 @@ Based on model insights:
 
 ---
 
-## 📈 10. Project Structure
+## 10. Project Structure
 
 customer-churn-analysis-telecom/
 │
@@ -163,7 +163,7 @@ customer-churn-analysis-telecom/
 
 ---
 
-## 🚀 11. Key Takeaways
+## 11. Key Takeaways
 
 - Churn prediction can significantly improve retention strategy.
 - Risk scoring is more powerful than simple binary prediction.
@@ -172,7 +172,7 @@ customer-churn-analysis-telecom/
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 Salma Bejtit  
 Aspiring Data Analyst | Machine Learning Enthusiast
